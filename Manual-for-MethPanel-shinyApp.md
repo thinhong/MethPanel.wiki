@@ -30,11 +30,11 @@ where users can visualise amplicon in group for comparison
 ![](https://github.com/thinhong/MethPanel/blob/master/figures/7_8_dnameth_group_full.png)
 
 # 4. Pattern
-DNA methylation of pattern can be shown in the heatmaps.
+Pattern of DNA methylation can be shown in the heatmaps.
 ![](https://github.com/thinhong/MethPanel/blob/master/figures/9_pattern.PNG)
 
 # 5. Polymorphism 
-Fifthly, polymorphism scores can be plotted for all amplicons and single amplicon.
+Polymorphism scores can be plotted for all amplicons and single amplicon.
 ![](https://github.com/thinhong/MethPanel/blob/master/figures/10_polymorphism.PNG)
 
 # 6. PCR bias correction
@@ -42,6 +42,6 @@ After downloading the template, the Expectation column (of DNA methylation from 
 
 <img src="https://github.com/thinhong/MethPanel/blob/master/figures/pcr_bias_guide.png" width="400">
 
-Finally, MethPanel allows users to correct PCR bias by amplicon and CpG site.
+_MethPanel_ allows users to correct PCR bias by amplicon and CpG site. The full table of before and after DNA methylation can be downloaded.
 ![](https://github.com/thinhong/MethPanel/blob/master/figures/11_pcr_bias.png)
 
