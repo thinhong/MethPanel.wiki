@@ -10,7 +10,7 @@ The shinyApp client of _MethPanel_ consists of a login page and 7 tabs:
 
 [**3. DNA methylation**](https://github.com/thinhong/MethPanel/wiki/3.-DNA-methylation): This tab allows you to discover DNA methylation levels of your samples and amplicons with a variety of options. You can also annotate the groups of your samples and make comparison among your groups, p-value of two-sided t test are provided.
 
-[**4. Pattern**](https://github.com/thinhong/MethPanel/wiki/4.-Pattern): The pattern of amplicons are displayed here, you are free to zoom in the interactive plots here to investigate them in more details.
+[**4. Pattern**](https://github.com/thinhong/MethPanel/wiki/4.-Pattern): The pattern of amplicons are displayed here, you are free to zoom in the interactive plots to investigate them in more details.
 
 [**5. Polymorphism**](https://github.com/thinhong/MethPanel/wiki/5.-Polymorphism): The relationship between polymorphism score and methylation level is plotted here.
 
