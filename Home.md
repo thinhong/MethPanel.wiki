@@ -4,7 +4,7 @@ The shinyApp client of _MethPanel_ consists of a login page and 7 tabs:
 
 [**Login page**](https://github.com/thinhong/MethPanel/wiki/0.-Login): You are required to login with your username and password here.
 
-[**1. Trimmed FASTQ QC**](https://github.com/thinhong/MethPanel/wiki/1.-Trimmed-FASTQ-QC): You can view quality control metrics and download quality control report of your concerned sample or all samples here.
+[**1. Trimmed FASTQ QC**](https://github.com/thinhong/MethPanel/wiki/1.-Trimmed-FASTQ-QC): You can view quality control metrics and download quality control reports of your concerning sample or all samples here.
 
 [**2. Alignment**](https://github.com/thinhong/MethPanel/wiki/2.-Alignment): You can select any alignment metric to visualize here and download a table comprises of all metrics. You can also annotate the groups of your samples and visualize these metrics by group.
 
