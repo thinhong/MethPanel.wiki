@@ -1,6 +1,6 @@
 # Overview
 
-The shinyApp client of _MethPanel_ consists of a login page and 7 tabs:
+The shinyApp client of _MethPanel_ consists of a login page and 7 component tabs:
 
 [**Login page**](https://github.com/thinhong/MethPanel/wiki/0.-Login): You are required to login with your username and password here.
 
