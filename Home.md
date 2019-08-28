@@ -2,7 +2,7 @@
 
 The shinyApp client of _MethPanel_ consists of a login page and 7 component tabs:
 
-[**Login page**](https://github.com/thinhong/MethPanel/wiki/0.-Login): You are required to login with your username and password here.
+[**Login page**](https://github.com/thinhong/MethPanel/wiki/0.-Login): You are required to login with your username and password here for secure sharing data with your collaborators.
 
 [**1. Trimmed FASTQ QC**](https://github.com/thinhong/MethPanel/wiki/1.-Trimmed-FASTQ-QC): You can view quality control metrics and download quality control reports of your concerning sample or all samples here.
 
