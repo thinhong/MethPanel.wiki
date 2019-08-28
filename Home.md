@@ -1,6 +1,4 @@
-# Welcome to _MethPanel_
-
-## Your workspace
+# Overview
 
 The shinyApp client of _MethPanel_ consists of a login page and 7 tabs:
 
