@@ -6,7 +6,7 @@ The shinyApp client of _MethPanel_ consists of a login page and 7 tabs:
 
 [**1. Trimmed FASTQ QC**](https://github.com/thinhong/MethPanel/wiki/1.-Trimmed-FASTQ-QC): You can view quality control metrics and download quality control report of your concerned sample or all samples here.
 
-[**2. Alignment**](https://github.com/thinhong/MethPanel/wiki/2.-Alignment): You can select any alignment metric to visualize here and download a table comprises of all metrics here. You can also annotate the groups of your samples and visualize these metrics by group.
+[**2. Alignment**](https://github.com/thinhong/MethPanel/wiki/2.-Alignment): You can select any alignment metric to visualize here and download a table comprises of all metrics. You can also annotate the groups of your samples and visualize these metrics by group.
 
 [**3. DNA methylation**](https://github.com/thinhong/MethPanel/wiki/3.-DNA-methylation): This tab allows you to discover DNA methylation levels of your samples and amplicons with a variety of options. You can also annotate the groups of your samples and make comparison among your groups, p-value of two-sided t test are provided.
 
